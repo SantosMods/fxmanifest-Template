@@ -1,1 +1,1 @@
-# fxmanifest-Template
+# FXmanifest Template
